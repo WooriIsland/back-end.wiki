@@ -8,3 +8,6 @@
 ![image](https://github.com/WooriIsland/back-end/assets/136250818/5c49af28-e298-4ea2-857a-9a1992c33ca7)
 ![image](https://github.com/WooriIsland/back-end/assets/136250818/f9a51f1a-7f6b-43f4-9119-5de8b6b657a6)
 ![image](https://github.com/WooriIsland/back-end/assets/136250818/e75e200f-edce-4fce-be6d-0939afe77e8c)
+
+
+![image](https://github.com/WooriIsland/back-end/assets/136250818/7bfe3476-dfa6-4ab5-b7f6-7e8de517a6b3)
